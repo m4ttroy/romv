@@ -28,6 +28,8 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'init_pos = romv.init_pos:main',
+            'form_control = romv.form_control:main',
         ],
     },
 )
